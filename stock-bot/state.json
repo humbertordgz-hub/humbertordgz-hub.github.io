@@ -1,26 +1,26 @@
 {
   "Best Buy": {
     "status": "error",
-    "checkedAt": "2026-12-23T02:44:37.562Z"
+    "checkedAt": "2026-12-23T09:09:16.128Z"
   },
   "Target": {
     "status": "unknown",
-    "checkedAt": "2026-12-23T02:44:42.535Z"
+    "checkedAt": "2026-12-23T09:09:21.027Z"
   },
   "Walmart": {
     "status": "blocked",
-    "checkedAt": "2026-12-23T02:44:46.926Z"
+    "checkedAt": "2026-12-23T09:09:24.652Z"
   },
   "Nintendo Store": {
     "status": "out_of_stock",
-    "checkedAt": "2026-12-23T02:44:50.770Z"
+    "checkedAt": "2026-12-23T09:09:28.375Z"
   },
   "GameStop": {
     "status": "unknown",
-    "checkedAt": "2026-12-23T02:44:54.329Z"
+    "checkedAt": "2026-12-23T09:09:32.193Z"
   },
   "Amazon": {
-    "status": "out_of_stock",
-    "checkedAt": "2026-12-23T02:44:59.004Z"
+    "status": "blocked",
+    "checkedAt": "2026-12-23T09:09:35.434Z"
   }
 }
